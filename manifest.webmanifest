@@ -1,0 +1,29 @@
+{
+  "id": "./ARK_Survival_Evolved_Commands_Styled.html",
+  "name": "ARK Command Index",
+  "short_name": "ARK Commands",
+  "description": "Unofficial ARK: Survival Evolved command reference.",
+  "start_url": "./ARK_Survival_Evolved_Commands_Styled.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b100e",
+  "theme_color": "#0b100e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
